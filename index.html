@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Trocha Alta</title>
+<meta name="claude:search" content="Prototipo navegable de una tienda en línea de equipo de senderismo. La persona busca y filtra productos, arma un equipo según la ruta, agrega al carrito, paga de forma simulada, guarda favoritos y sigue sus pedidos. Incluye wireframes y mockups. Aspecto de señal de sendero en azul laguna y amarillo.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Prototipo académico de tienda en línea de equipo de senderismo">
+<link rel="preload" href="overpass.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="estilos.css"></head><body>
+<a class="salto" href="#contenido" id="salto">Saltar al contenido</a>
+<div class="aviso">Prototipo académico: productos, pagos y pedidos son simulados.</div>
+<header><div class="w cab"><a class="logo" href="#inicio">Trocha Alta</a>
+<form class="busca" id="fb" role="search"><input id="q" type="search" autocomplete="off" aria-label="Buscar productos" placeholder="Busca botas, morral, carpa…"><button type="submit" aria-label="Buscar"></button><div class="sug" id="sug" hidden></div></form>
+<div class="acc" id="acc"></div></div>
+<nav class="cat" aria-label="Categorías"><ul class="w" id="cats"></ul></nav></header>
+<main id="contenido" tabindex="-1"></main>
+<footer><div class="w"><div class="pila"><span class="logo" style="justify-self:start">Trocha Alta</span><p>Equipo para caminar la montaña colombiana. Marca ficticia creada para la asignatura Ingeniería Web.</p></div>
+<div><h3>Ayuda</h3><ul><li><a href="#pedidos">Seguir mi pedido</a></li><li><a href="#cambios">Cambios y retracto</a></li><li><a href="#datos">Tratamiento de datos</a></li></ul></div>
+<div><h3>Proyecto</h3><ul><li><a href="wireframes.html">Ver wireframes</a></li><li><a href="mockups.html">Ver mockups</a></li><li><a href="#gestion">Gestión del catálogo</a></li><li><button class="lk" data-a="reiniciar">Reiniciar la demostración</button></li></ul></div></div></footer>
+<nav class="bajo" id="bajo" aria-label="Navegación principal"></nav><div id="aviso" role="status" aria-live="polite"></div>
+<script src="datos.js"></script><script src="app.js"></script></body></html>
